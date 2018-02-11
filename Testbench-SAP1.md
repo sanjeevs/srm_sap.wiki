@@ -1,0 +1,1 @@
+The full chip SAP1 instantiates the block level design [BlockA](https://github.com/sanjeevs/srm_sap/wiki/blockA)
