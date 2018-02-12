@@ -7,10 +7,13 @@ class blockA_srm_reg_sequence extends uvm_sequence;
   srm_base_handle handle;      // Handle to select adapter.
   ....
   virtual task body();
-    regmodel.r1_reg_inst.write(handle, exp_data);
-    regmodel.r1_reg_inst.read(handle, rd_data);
+
+    regmodel.r1_reg_inst.write(handle, exp_data);**
+    regmodel.r1_reg_inst.read(handle, rd_data);**
+
     if(rd_data != exp_data) begin
        // ERROR
+    end
    endtask
 endclass  
   
