@@ -1,6 +1,22 @@
-The full chip SAP1 instantiates the block level design [BlockA](https://github.com/sanjeevs/srm_sap/wiki/blockA) with a host block. This is shown ![below](https://github.com/sanjeevs/srm_sap/blob/master/docs/sap1_dut.jpg)
-The uvm testbench for the design instantiates the host adapter and agent for access to the block. It also instantiates the backdoor adapter and the Pio adapter from the block level. This is shown ![below](https://github.com/sanjeevs/srm_sap/blob/master/docs/sap1_tb.jpg)
+The full chip SAP1 instantiates the block level design [BlockA](https://github.com/sanjeevs/srm_sap/wiki/blockA) with a host block. This is shown below ![below](https://github.com/sanjeevs/srm_sap/blob/master/docs/sap1_dut.jpg)
+The host block decodes the host transaction on the bus as per the address map and converts it to a pio transaction that is sent to "*blockA*". The address map of Sap1 is shown below ![below](https://github.com/sanjeevs/srm_sap/blob/master/docs/sap1_addr_map.jpg)
+
+The uvm testbench for the design instantiates the host adapter and agent for access to the block. It also instantiates the backdoor adapter and the Pio adapter from the block level. This is shown below ![below](https://github.com/sanjeevs/srm_sap/blob/master/docs/sap1_tb.jpg)
 
 This allows the same block level sequence to run unchanged on all the 3 adapters. The selection is done by the test writer by passing the correct handle to the sequence.  
+```
+  reg_seq = blockA_srm_reg_sequence::type_id::create("blockA_srm_reg_sequence");
+  
+  // Run the sequence through the host agent for full fidelity.
+  reg_seq.initialize(.regmodel(regmodel.blockA), .handle(host_handle));
+  reg_seq.start(null);
+  
+   // Run the same sequence again through backdoor.
+   reg_seq.handle = backdoor_handle;
+   reg_seq.start(null);
 
-For full fidelity, the test writer can pass the host handle to the sequence. For faster configuration, the test writer can pass the Pio handle.  This still runs the cycles but does not have the overhead of the host bus. For zero time access, the test writer can use the backdoor handle.
+   // Run the same sequence directly on blockA internal bus. No cycles are actually run
+   // on the host bus which makes it faster than frontdoor but slower than backdoor.
+   reg_seq.handle = pio_handle;
+   reg_seq.start(null);
+```
