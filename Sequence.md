@@ -10,9 +10,7 @@ class blockA_srm_reg_sequence extends uvm_sequence;
     regmodel.r1_reg_inst.write(handle, exp_data);
     regmodel.r1_reg_inst.read(handle, rd_data);
     if(rd_data != exp_data) begin
-      `uvm_error(get_full_name(), 
-        $psprintf("Read Mismatch. Reg r1 ReadData=0x%0x, Exp=0x%0x", rd_data, exp_data))
-    end
+       // ERROR
    endtask
 endclass  
   
