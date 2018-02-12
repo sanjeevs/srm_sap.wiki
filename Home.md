@@ -1,6 +1,6 @@
-This demo demonstrates the use of the [Simple Register Model](https://github.com/Juniper/simple_reg_model) in multiple uvm testbenches.
+This demo demonstrates the use of the [Simple Register Model](https://github.com/Juniper/simple_reg_model) in generating register model for multiple uvm testbenches. A simple [sequence](https://github.com/sanjeevs/srm_sap/wiki/Sequence) is written that issues read/write operations. The SRM register model converts it to a generic transaction and routes it to the correct adapter. The adapter then executes the transaction on the DUT. 
 
-The focus of this demo is to demonstrate how we can use the same [sequence](https://github.com/sanjeevs/srm_sap/wiki/Sequence) across multiple testbenches from block level to full chip and to system level. Also, the sequences can run on a variety of adapters depending on the intent of the test writer.
+The focus of this demo is to demonstrate how we can use the same sequence across multiple testbenches from block level to full chip and to system level. Also, the sequences can run on a variety of adapters depending on the intent of the test writer.
  
 The demo consists of 3 designs with their own standalone uvm testbenches. 
 
