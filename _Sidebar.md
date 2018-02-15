@@ -3,6 +3,8 @@
    1. [[SRM Register R1]]  
    2. [[SRM Table]]  
 3. [[SAP1]]  
+   1. [[SAP1 Register Model]]
 4. [[SAP2]]  
+   1. [[SAP2 Register Model]]
 5. [[Sequence]]  
 6. [[Todo]]  
