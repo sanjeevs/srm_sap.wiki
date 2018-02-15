@@ -1,6 +1,6 @@
 1. [[Home]]  
 2. [[BlockA]]  
-   1. [[SRM Register]]  
+   1. [[SRM Register R1]]  
    2. [[SRM Table]]  
 3. [[SAP1]]  
 4. [[SAP2]]  
