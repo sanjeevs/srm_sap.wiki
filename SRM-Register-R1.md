@@ -1,4 +1,5 @@
-// EXAMPLE OF blockA Containing a **32b** register **r1** with a field called **field0**.
+# Example Register r1
+ Below is the code for blockA regmodel containing a register **32b** register **r1** with a field called **field0**.
 ```
 class BlockA extends srm_node;
   //------------------------------------------------------
