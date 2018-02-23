@@ -4,7 +4,7 @@
    2. [[SRM Table]]  
 3. [[SAP1]]  
    1. [[SAP1 Register Model]]
-   2. [[SAP1 Test]]
+   2. [[SAP1_Test]]
 4. [[SAP2]]  
    1. [[SAP2 Register Model]]
 5. [[Sequence]]  
