@@ -5,7 +5,7 @@ The focus of this demo is to demonstrate how we can use the same sequence across
 The demo consists of 3 designs with their own standalone uvm testbenches. 
 
 1. Block Level Testbench (BlockA):
-Validate a block level design [BlockA](https://github.com/sanjeevs/srm_sap/wiki/blockA) in a testbench. The blockA has a single register and table and uses an internal PIO bus to access configuration. 
+Validate a block level design [BlockA](https://github.com/sanjeevs/srm_sap/wiki/blockA) in a testbench. The blockA has a single register and table and uses an internal bus called PIO(Programmed Input Output) to access configuration. 
 
 2. Chip Level Testbench (SAP1)  
 Here the DUT is a chip [SAP1](https://github.com/sanjeevs/srm_sap/wiki/Sap1) that instantiates the host block and BlockA. 
