@@ -1,7 +1,7 @@
 1. [[Home]]  
 2. [[BlockA]]  
    1. [[SRM Register R1]]  
-   2. [[SRM Table]]  
+   2. [[SRM Table T1]]  
 3. [[SAP1]]  
    1. [[SAP1 Register Model]]
    2. [[SAP1_Test]]
